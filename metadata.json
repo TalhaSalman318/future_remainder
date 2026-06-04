@@ -1,0 +1,6 @@
+{
+  "name": "Smart Reminders",
+  "description": "A smart reminder and future messaging application with fully enabled local scheduled notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
